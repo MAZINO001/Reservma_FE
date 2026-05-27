@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# OS
+Desktop.ini
+Thumbs.db
+
+# IDE
+/.idea
+/.vscode
+/.zed
+
+# i18n compiled output (if any)
+/public/locales/*.compiled.json
